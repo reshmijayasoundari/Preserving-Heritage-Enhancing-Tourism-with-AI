@@ -1,0 +1,3 @@
+run,best_val_accuracy,test_accuracy,train_to_val_gap
+Without augmentation,0.958,0.942,3.8
+With augmentation,0.947,0.921,-0.9
