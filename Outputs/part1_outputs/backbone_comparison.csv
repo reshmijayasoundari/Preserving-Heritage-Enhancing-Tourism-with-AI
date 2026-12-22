@@ -1,4 +1,0 @@
-backbone,params_M,sec_per_epoch,val_accuracy
-MobileNetV2,2.3,30.5,0.905
-ResNet50,23.6,22.9,0.929
-VGG16,14.7,27.7,0.866
