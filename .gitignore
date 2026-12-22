@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large files kept out of the repository (datasets and trained models)
+part1_structure_classification/data/
+part1_structure_classification/models/
+part2_tourism_recommender/data/raw/
+*.zip
+*.h5
+*.keras
